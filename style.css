@@ -1,0 +1,132 @@
+/* Configurações Gerais e Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #fcf9f5; /* Fundo bege bem claro */
+    color: #4a3b32; /* Texto marrom escuro */
+}
+
+/* Cabeçalho (Header) */
+header {
+    background-color: #4a3b32; /* Marrom café */
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-style: italic;
+    color: #d1b8a3; /* Bege claro para contraste */
+}
+
+/* Container do Conteúdo Principal */
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Seções de Conteúdo (Sections) */
+section {
+    background-color: #ffffff;
+    margin-bottom: 30px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Sombra leve */
+}
+
+h2 {
+    color: #6f4e37; /* Marrom intermediário */
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f0e6df;
+    padding-bottom: 5px;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Formatação da Imagem */
+.img-destaque {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover; /* Ajusta a imagem sem distorcer */
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+/* Formatação da Lista Ordenada/Não Ordenada */
+ul {
+    list-style-position: inside;
+    margin-left: 10px;
+}
+
+ul li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #f0e6df;
+}
+
+/* Formatação da Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e0d0c5;
+}
+
+th {
+    background-color: #6f4e37;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fdfbf7; /* Efeito zebrado leve nas linhas */
+}
+
+/* Botão do Link Externo */
+.btn-link {
+    display: inline-block;
+    background-color: #6f4e37;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-link:hover {
+    background-color: #4a3b32; /* Escurece o botão ao passar o mouse */
+}
+
+/* Rodapé (Footer) */
+footer {
+    background-color: #332720; /* Marrom bem escuro quase preto */
+    color: #d1b8a3;
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+    margin-bottom: 5px;
+}
